@@ -1,0 +1,12 @@
+{
+  "bracket_depth": {
+    "prefix": "bracket_depth",
+    "body": "bracket_depth(${1:tokens})",
+    "description": "Bracket Depth \u00b7 Check a stream encoded as plus one for open and minus one for close and return maximum balanced nesting. Reject premature closes and unfinished groups."
+  },
+  "Import bracket_depth": {
+    "prefix": "use_bracket_depth",
+    "body": "use vendor::bracket_depth::bracket_depth;",
+    "description": "Import the installed Bracket Depth module"
+  }
+}
