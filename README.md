@@ -6,6 +6,9 @@ Check a stream encoded as plus one for open and minus one for close and return m
 
 Testing, documents and accessible interfaces · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-bracket-depth](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-bracket-depth.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-bracket-depth)
+
 ## Function
 
 ```blyx
